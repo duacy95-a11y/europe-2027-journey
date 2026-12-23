@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efe4">
+  <meta name="description" content="冬日出走 · 德意七城：2027.01.22 — 02.03，从莱茵河到台伯河的分日旅行手账。含票码直达、德铁与意铁实时列车动态。">
+  <title>冬日出走 · 德意七城｜2027 私人旅行手账</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f4efe4' stroke='%23b34a2f' stroke-width='3'/%3E%3Cpath d='M15 36c8-12 13 5 20-6s9-5 14-10' fill='none' stroke='%23b34a2f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <button class="brand" id="brandHome" aria-label="回到封面">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="19" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 25c5-8 9 4 14-4s6-4 10-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 4"/><circle cx="9" cy="25" r="2.2" fill="currentColor"/><circle cx="33" cy="14" r="2.8" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text"><b>冬日出走</b><small>RHINE → TIBER · 2027</small></span>
+    </button>
+    <div class="top-progress" aria-hidden="true"><span id="topProgress"></span></div>
+    <div class="top-actions">
+      <button class="top-btn" id="openOverview" aria-label="打开全部行程总览"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></button>
+      <button class="top-btn wallet-btn" id="openWallet" aria-label="打开票夹"><svg viewBox="0 0 24 24"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="M4 9h16M15 13h5v3h-5a1.5 1.5 0 0 1 0-3z"/></svg><span>票夹</span><i class="wallet-count">8</i></button>
+    </div>
+  </header>
+
+  <main class="viewport" id="viewport" aria-label="旅行手账分页">
+    <div class="track" id="track"></div>
+  </main>
+
+  <div class="swipe-tip" id="swipeTip"><span>←</span> 左右滑动，翻阅每一天 <span>→</span></div>
+
+  <nav class="dock" id="dock" aria-label="分日导航">
+    <button class="dock-arrow" id="prevBtn" aria-label="前一天"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+    <button class="dock-center" id="dockCenter" aria-label="打开总览">
+      <span class="dock-kicker" id="dockKicker">TRAVEL JOURNAL</span>
+      <span class="dock-title" id="dockTitle">2027 · 冬日出走</span>
+      <span class="dock-dots" id="dockDots" aria-hidden="true"></span>
+    </button>
+    <button class="dock-arrow" id="nextBtn" aria-label="后一天"><svg viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+  </nav>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="overlay-backdrop" data-close></div>
+    <section class="overlay-panel" role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
+      <header class="overlay-head">
+        <div><small id="overlayKicker">CONTENTS</small><h2 id="overlayTitle">全部行程</h2></div>
+        <button class="overlay-close" data-close aria-label="关闭">×</button>
+      </header>
+      <div class="overlay-body" id="overlayBody"></div>
+    </section>
+  </div>
+
+  <noscript><div class="noscript">此旅行手账需要开启 JavaScript 才能翻阅。</div></noscript>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/routes.js"></script>
+  <script src="assets/js/live-initial.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
