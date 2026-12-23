@@ -24,6 +24,7 @@
 - 意铁 Trenitalia 使用 ViaggiaTreno 官方接口：确认当天运行后显示预计到发、延误、计划/实际站台与**最后探测站**。接口不提供连续 GPS，因此标记按探测站位置展示，非连续轨迹。
 - 公开数据仅供参考；延误、股道变更、临时停运以车站大屏和铁路公司通知为准。GitHub Actions 的定时任务可能延迟，页面上的「更新」时间为实际快照时间。
 - `.github/workflows/live.yml` 每 5 分钟（可手动触发）运行 `scripts/fetch-live.mjs`，构建仅包含 `data/live.json` 的 `live` 分支快照。工作流需要 Actions 与 Contents 写权限。若仓库长期无人访问，GitHub 可能自动暂停定时工作流，可在 Actions 页面重新启用。
+- **启用状态（2026-12-24）**：站点和首份 `live` 快照已发布；当前发布凭据只有 `repo` scope，缺少 `workflow` scope，GitHub 拒绝写入 `.github/workflows/live.yml`，所以定时更新尚未启用。模板备份在 `scripts/live-workflow.pending.yml`。在 GitHub 网页将模板内容新建为 `.github/workflows/live.yml`（或换用带 `repo` + `workflow` scope 的 classic PAT 后提交本地工作流文件），再到 Actions 启用并手动运行一次。
 
 ## 隐私与安全
 
