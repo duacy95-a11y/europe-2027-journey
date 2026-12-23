@@ -170,7 +170,7 @@ window.TRIP = {
     },
     {
       n: 4, date: "2027-01-25", short: "01.25", wd: "周一", wdEn: "MON", phase: "德国 · 慕尼黑", place: "München", en: "ROYAL & GREEN", theme: "art",
-      title: "宫殿、绿地与一杯熱可可", lead: "不赶路的城市日：上午看巴伐利亚王室的金碧辉煌，下午在冬季的英国花园里把手插进口袋。",
+      title: "宫殿、绿地与一杯热可可", lead: "不赶路的城市日：上午看巴伐利亚王室的金碧辉煌，下午在冬季的英国花园里把手插进口袋。",
       photo: "assets/photos/residenz.webp", photoPos: "50% 42%", photoCaption: "慕尼黑王宫 · 从空中俯瞰宫殿与宫廷花园。", staySmall: "连住 Bob W Munich Old Town",
       chips: ["城市漫步", "慕尼黑王宫", "英国花园"],
       schedule: [

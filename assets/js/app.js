@@ -531,7 +531,7 @@
       '<div class="v-top"><span class="v-label">' + ICONS.spark + 'E-TICKET · 已出票预约</span><span class="v-price">' + esc(v.price) + '</span></div>' +
       '<h3 class="v-title">' + esc(v.title) + '</h3><p class="v-sub">' + esc(v.sub) + '</p>' +
       '<div class="v-main"><div class="v-when"><small>入场日期 · 预约时段</small><b>' + esc(day) + (time ? ' · ' + esc(time) : '') + '</b><span>' + esc(v.extra) + '</span></div>' +
-      '<a class="v-thumb" href="' + esc(v.image) + '" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开完整票面与票码"><img src="' + esc(v.image) + '" alt="' + esc(v.imageAlt) + '" loading="lazy" decoding="async" draggable="false"><span>查看完整票码 ↗</span></a></div>' +
+      '<a class="v-thumb" href="' + esc(v.image) + '" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开完整票面与票码"><img src="' + esc(v.image) + '" alt="' + esc(v.imageAlt) + '" decoding="async" draggable="false"><span>查看完整票码 ↗</span></a></div>' +
       '<div class="v-foot"><div class="v-code"><small>票号 / 预约码</small><b>' + esc(v.code) + '</b></div><a class="ticket-btn" href="' + esc(v.image) + '" target="_blank" rel="noopener noreferrer">' + ICONS.ticket + '<span>' + esc(v.linkLabel || '打开票码') + '</span></a></div>' +
     '</article>';
   }
@@ -645,7 +645,7 @@
         '</header>' +
         '<div class="day-grid">' +
           '<aside class="day-aside">' +
-            '<figure class="photo-card"><span class="photo-frame">FRAME ' + pad(d.n) + ' / 13</span><img src="' + esc(d.photo) + '" alt="' + esc(d.photoCaption) + '" loading="' + (pageIndex <= 2 ? 'eager' : 'lazy') + '" decoding="async" draggable="false"' + pos + '><figcaption>' + esc(d.photoCaption) + '</figcaption></figure>' +
+            '<figure class="photo-card"><span class="photo-frame">FRAME ' + pad(d.n) + ' / 13</span><img src="' + esc(d.photo) + '" alt="' + esc(d.photoCaption) + '" decoding="async" draggable="false"' + pos + '><figcaption>' + esc(d.photoCaption) + '</figcaption></figure>' +
             '<div class="day-chips">' + chips + '</div>' + stayMini +
           '</aside>' +
           '<div class="day-main">' + main + '</div>' +
